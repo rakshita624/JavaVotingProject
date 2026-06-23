@@ -1,0 +1,12 @@
+{
+    "java.debug.settings.onBuildFailureProceed": true,
+    "java.project.referencedLibraries": {
+        "include": [
+            "lib/**/*.jar"
+        ],
+        "exclude": [
+            "c:\\Users\\Rakshita\\Downloads\\spark-core-2.9.4.jar"
+        ]
+    },
+    "java.configuration.updateBuildConfiguration": "interactive"
+}
